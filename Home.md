@@ -1,2 +1,2 @@
 Welcome to the test wiki!
-this is a test, only stuy git!
+this is a test, only study git!
